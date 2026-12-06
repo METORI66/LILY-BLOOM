@@ -475,11 +475,11 @@
                                                                                         dpr = Math.min(window.devicePixelRatio || 1, 2);
                                                                                         const w = window.innerWidth, h = window.innerHeight;
                                                                                         fontSize = clamp(Math.floor(Math.min(w / 100, h / 85)), 5, 11);
-                                                                                        sctx.font = `bold ${fontSize}px Menlo, Consolas, "DejaVu Sans Mono", monospace`;
-                                                                                        cellW = sctx.measureText('M').width || fontSize * 0.6;
                                                                                         cellH = fontSize;
                                                                                         screen.width = Math.floor(w * dpr);
                                                                                         screen.height = Math.floor(h * dpr);
+                                                                                        sctx.font = `bold ${fontSize}px Menlo, Consolas, "Dejavu Sans Mono", monospace`;
+                                                                                        cellW = sctx.measureText('M').width || fontSize * 0.6;
                                                                                         cols = Math.ceil(w / cellW);
                                                                                         rows = Math.ceil(h / cellH);
                                                                                         off.width = cols;
